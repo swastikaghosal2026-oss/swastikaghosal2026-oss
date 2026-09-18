@@ -2,6 +2,7 @@
 
 ### Aspiring Data Analyst | B.Tech CSIT Student | Competitive Programmer
 
+Ex-AoTian | Drop AOT Start of 2nd Year
 ---
 
 ## Introduction
